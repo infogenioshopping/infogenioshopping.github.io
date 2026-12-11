@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infogenio Shop · Modelos prontos para o seu negócio</title>
+<meta name="description" content="Kits de modelos para padaria, doceria e manicure. Edite no Canva grátis. R$ 9,90.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23073B2C'/><text x='32' y='44' font-size='34' font-weight='800' text-anchor='middle' fill='%23F2A93B' font-family='Arial'>iS</text></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:#FBF6EC;color:#1E1B16;line-height:1.5;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.12}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:#073B2C;color:#fff}
+.bar{display:flex;align-items:center;gap:10px;padding-top:16px;padding-bottom:16px}
+.logo{width:38px;height:38px;border-radius:10px;background:#F2A93B;color:#073B2C;font-weight:700;display:grid;place-items:center}
+.bar b{font-size:17px}
+.hero{background:radial-gradient(circle at 70% 20%,#12614A,#073B2C 60%);color:#fff;text-align:center;padding:26px 0 44px;overflow:hidden}
+.hero h1{font-size:clamp(34px,8vw,60px);max-width:760px;margin:0 auto}
+.hero h1 em{color:#F7C25E}
+.hero .sub{max-width:520px;margin:14px auto 0;color:#DCEBE4}
+.fan{position:relative;height:clamp(270px,66vw,400px);margin:30px auto 26px;max-width:520px}
+.fan img{position:absolute;left:50%;top:10px;width:44%;height:auto;border-radius:10px;box-shadow:0 22px 45px rgba(0,0,0,.45);animation:in .8s ease both}
+.fan img:nth-child(1){transform:translateX(-112%) rotate(-9deg);top:34px}
+.fan img:nth-child(3){transform:translateX(12%) rotate(9deg);top:34px;animation-delay:.2s}
+.fan img:nth-child(2){transform:translateX(-50%);width:50%;z-index:2;top:0;animation-delay:.1s}
+@keyframes in{from{opacity:0;translate:0 30px}}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.chips a{background:#fff;color:#073B2C;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:99px;font-size:15px}
+.trust{background:#F2A93B;color:#26190A;font-weight:600;font-size:14px}
+.trust .wrap{display:flex;justify-content:center;gap:6px 26px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.kit{padding:52px 0}
+.pad{background:#24160D;color:#FBF1E2;--accent:#E0552F;--soft:#F2B96B}
+.doc{background:#FBEAEC;color:#2B1210;--accent:#B5174A;--soft:#B5174A}
+.man{background:#3A1226;color:#FBEFF1;--accent:#D4A85F;--soft:#E9C98F}
+.tag{display:inline-block;border:1.5px solid var(--soft);color:var(--soft);border-radius:99px;padding:3px 13px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.kit h2{font-size:clamp(29px,6vw,44px);margin-top:12px}
+.frase{max-width:560px;margin-top:8px;opacity:.9}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 0 12px;align-items:flex-end}
+.shot{flex:none;border:0;background:none;color:inherit;cursor:zoom-in;scroll-snap-align:start;font:inherit;text-align:left}
+.shot img{height:300px;width:auto;display:block;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.shot span{display:block;font-size:12px;opacity:.8;margin-top:7px}
+.hint{font-size:12px;opacity:.65}
+.buybox{display:grid;gap:22px;margin-top:22px}
+.buybox ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:7px 14px;font-size:14px;align-content:center}
+.buybox li{padding-left:20px;position:relative}
+.buybox li:before{content:'✓';position:absolute;left:0;color:var(--soft);font-weight:700}
+.pay{background:#fff;color:#1E1B16;border-radius:20px;padding:20px;text-align:center;box-shadow:0 14px 34px rgba(0,0,0,.2)}
+.price{font-family:Poppins,sans-serif;font-size:56px;font-weight:700;line-height:1}
+.price small{font-size:22px;margin-right:4px}.price sup{font-size:28px;vertical-align:top;position:relative;top:6px}
+.once{font-size:13px;color:#6B6459;margin-bottom:12px}
+.btn{display:block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px;border-radius:12px}
+.man .btn{color:#2A0C1B}
+.more{display:inline-block;margin-top:12px;color:#4A443B;font-size:13px}
+.block{padding:52px 0;text-align:center}
+.block h2{font-size:clamp(27px,5vw,38px)}
+.steps{display:grid;gap:14px;margin-top:24px;text-align:left}
+.step{background:#fff;border-radius:16px;padding:20px;box-shadow:0 5px 18px rgba(60,40,10,.08)}
+.step i{font:800 30px 'Playfair Display',serif;color:#C9861D}
+.step p{font-size:14px;color:#5B544A}
+.orc{background:#E7F0EB;border-radius:22px;padding:26px 22px;text-align:left;display:grid;gap:18px}
+.orc h3{font-size:26px;color:#073B2C}
+.orc p{font-size:14px;margin-top:8px}
+.orc .btn{background:#073B2C;margin-top:14px}
+.mail{background:#fff;border-radius:14px;padding:16px;font-size:13px;align-self:center}
+.mail div{display:flex;justify-content:space-between;border-top:1px solid #E5E5E5;padding:9px 0}
+.mail small{color:#777}
+details{background:#fff;border-radius:12px;padding:15px 18px;margin-top:10px;text-align:left}
+summary{font-weight:600;cursor:pointer}details p{font-size:14px;margin-top:8px;color:#5B544A}
+footer{background:#073B2C;color:#BBD3C8;text-align:center;padding:28px 20px;font-size:13px}
+dialog{border:0;background:transparent;margin:auto;max-width:94vw;max-height:94vh;overflow:hidden}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{max-width:94vw;max-height:90vh;display:block;border-radius:10px;cursor:zoom-out}
+@media(min-width:760px){
+ .buybox{grid-template-columns:1fr 320px;align-items:center}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .orc{grid-template-columns:1fr 1fr;padding:36px}
+ .shot img{height:340px}
+}
+@media(prefers-reduced-motion:reduce){.fan img{animation:none}html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="wrap bar"><span class="logo">iS</span><b>Infogenio Shop</b></div></header>
+<div class="hero"><div class="wrap">
+ <h1>Seu negócio com cara de <em>marca grande</em> neste Natal</h1>
+ <p class="sub">Cardápios, etiquetas, fichas e posts prontos. Você só troca o nome e os preços no Canva grátis.</p>
+ <div class="fan"><img src="doceria-1.webp" width="509" height="720" alt="Modelo de exemplo" ><img src="padaria-1.webp" width="509" height="720" alt="Modelo de exemplo" ><img src="manicure-1.webp" width="509" height="720" alt="Modelo de exemplo" ></div>
+ <nav class="chips"><a href="#padaria">🥖 Padaria</a><a href="#doceria">🧁 Doceria</a><a href="#manicure">💅 Manicure</a></nav>
+</div></div>
+<div class="trust"><div class="wrap"><span>✓ 10 modelos por kit</span><span>✓ R$ 9,90 uma vez só</span><span>✓ Reembolso em até 7 dias</span></div></div>
+<main>
+<section class="kit pad" id="padaria">
+ <div class="wrap">
+  <p class="tag">Novo · com Natal</p>
+  <h2>Kit Panificadora Pronta</h2>
+  <p class="frase">Do cardápio ao post do panetone: sua padaria pronta para vender no Natal.</p>
+  <div class="strip"><button class="shot" aria-label="Ampliar: Cardápio de pães"><img src="padaria-1.webp" width="509" height="720" alt="Cardápio de pães" loading=lazy><span>Cardápio de pães</span></button><button class="shot" aria-label="Ampliar: Natal na padaria"><img src="padaria-2.webp" width="509" height="720" alt="Natal na padaria" loading=lazy><span>Natal na padaria</span></button><button class="shot" aria-label="Ampliar: Cestas de café"><img src="padaria-3.webp" width="509" height="720" alt="Cestas de café" loading=lazy><span>Cestas de café</span></button><button class="shot" aria-label="Ampliar: Salgados e doces"><img src="padaria-4.webp" width="509" height="720" alt="Salgados e doces" loading=lazy><span>Salgados e doces</span></button><button class="shot" aria-label="Ampliar: Post do panetone"><img src="padaria-5.webp" width="600" height="600" alt="Post do panetone" loading=lazy><span>Post do panetone</span></button></div>
+  <p class="hint">Arraste para o lado e toque para ampliar →</p>
+  <div class="buybox">
+   <ul><li>Cardápio de pães</li><li>Salgados e doces (o cento)</li><li>Cardápio de Natal</li><li>Cestas de café</li><li>Ficha de encomenda</li><li>Etiqueta de pão caseiro</li><li>4 posts para redes</li></ul>
+   <div class="pay">
+    <p class="price"><small>R$</small>9<sup>,90</sup></p>
+    <p class="once">pagamento único</p>
+    <a class="btn" href="https://pay.kiwify.com.br/teqHtNn">Quero este kit</a>
+    <a class="more" href="https://telegra.ph/Kit-Panificadora-Pronta-12-11">Ver todos os detalhes</a>
+   </div>
+  </div>
+ </div>
+</section><section class="kit doc" id="doceria">
+ <div class="wrap">
+  <p class="tag">Com bônus de Natal</p>
+  <h2>Kit Doceria Pronta</h2>
+  <p class="frase">Seus doces com apresentação de confeitaria chique, do cardápio à etiqueta.</p>
+  <div class="strip"><button class="shot" aria-label="Ampliar: Cardápio de doces"><img src="doceria-1.webp" width="509" height="720" alt="Cardápio de doces" loading=lazy><span>Cardápio de doces</span></button><button class="shot" aria-label="Ampliar: Bônus de Natal"><img src="doceria-2.webp" width="509" height="720" alt="Bônus de Natal" loading=lazy><span>Bônus de Natal</span></button><button class="shot" aria-label="Ampliar: Post de promoção"><img src="doceria-3.webp" width="600" height="600" alt="Post de promoção" loading=lazy><span>Post de promoção</span></button><button class="shot" aria-label="Ampliar: Sabores e tamanhos"><img src="doceria-4.webp" width="509" height="720" alt="Sabores e tamanhos" loading=lazy><span>Sabores e tamanhos</span></button><button class="shot" aria-label="Ampliar: Post sabor do dia"><img src="doceria-5.webp" width="600" height="600" alt="Post sabor do dia" loading=lazy><span>Post sabor do dia</span></button></div>
+  <p class="hint">Arraste para o lado e toque para ampliar →</p>
+  <div class="buybox">
+   <ul><li>Cardápio de doces</li><li>Tabela de sabores</li><li>2 etiquetas</li><li>Ficha de encomenda</li><li>Orçamento</li><li>Cartão de agradecimento</li><li>3 posts</li><li>Bônus: 4 peças de Natal</li></ul>
+   <div class="pay">
+    <p class="price"><small>R$</small>9<sup>,90</sup></p>
+    <p class="once">pagamento único</p>
+    <a class="btn" href="https://pay.kiwify.com.br/HbZREdZ">Quero este kit</a>
+    <a class="more" href="https://telegra.ph/Kit-Doceria-Pronta-12-10">Ver todos os detalhes</a>
+   </div>
+  </div>
+ </div>
+</section><section class="kit man" id="manicure">
+ <div class="wrap">
+  <p class="tag">Agenda cheia em dezembro</p>
+  <h2>Kit Manicure Pronta</h2>
+  <p class="frase">Tabela, agenda, fidelidade e vale-presente com cara de estúdio profissional.</p>
+  <div class="strip"><button class="shot" aria-label="Ampliar: Tabela de preços"><img src="manicure-1.webp" width="509" height="720" alt="Tabela de preços" loading=lazy><span>Tabela de preços</span></button><button class="shot" aria-label="Ampliar: Pacotes do mês"><img src="manicure-2.webp" width="509" height="720" alt="Pacotes do mês" loading=lazy><span>Pacotes do mês</span></button><button class="shot" aria-label="Ampliar: Post tem horário"><img src="manicure-3.webp" width="600" height="600" alt="Post tem horário" loading=lazy><span>Post tem horário</span></button><button class="shot" aria-label="Ampliar: Post de promoção"><img src="manicure-4.webp" width="600" height="600" alt="Post de promoção" loading=lazy><span>Post de promoção</span></button><button class="shot" aria-label="Ampliar: Vale-presente"><img src="manicure-5.webp" width="600" height="343" alt="Vale-presente" loading=lazy><span>Vale-presente</span></button></div>
+  <p class="hint">Arraste para o lado e toque para ampliar →</p>
+  <div class="buybox">
+   <ul><li>Tabela de preços</li><li>Pacotes do mês</li><li>Ficha da cliente</li><li>Agenda semanal</li><li>Cuidados com as unhas</li><li>Cartão fidelidade</li><li>Vale-presente</li><li>3 posts</li></ul>
+   <div class="pay">
+    <p class="price"><small>R$</small>9<sup>,90</sup></p>
+    <p class="once">pagamento único</p>
+    <a class="btn" href="https://pay.kiwify.com.br/ojlZZlc">Quero este kit</a>
+    <a class="more" href="https://telegra.ph/Kit-Manicure-Pronta-12-10">Ver todos os detalhes</a>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="block"><div class="wrap">
+ <h2>Pronto em 3 passos</h2>
+ <div class="steps">
+  <div class="step"><i>1</i><h3>Compre</h3><p>Você recebe um PDF com o link do seu kit.</p></div>
+  <div class="step"><i>2</i><h3>Troque os dados</h3><p>Faça a sua cópia no Canva e coloque nome, preços e telefone.</p></div>
+  <div class="step"><i>3</i><h3>Imprima ou poste</h3><p>Baixe e leve para o balcão, a embalagem ou o Instagram.</p></div>
+ </div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap"><div class="orc">
+ <div>
+  <h3>Faz orçamentos? Não deixe nenhum esquecido.</h3>
+  <p>Controle de Orçamentos em Aberto: você anota num formulário curto e recebe todo dia um e-mail com o que ainda está em aberto. Para Google Planilhas.</p>
+  <p><b>R$ 47</b>, pagamento único.</p>
+  <a class="btn" href="https://pay.kiwify.com.br/OEQ01z3">Quero o controle</a>
+  <a class="more" href="https://telegra.ph/Controle-de-Or%C3%A7amentos-em-Aberto-12-10">Ver detalhes e requisitos</a>
+ </div>
+ <div class="mail"><b>📬 Orçamentos em aberto</b><br><small>Exemplo ilustrativo</small>
+  <div><span>Cliente A · reforma</span><b>R$ 1.200</b></div>
+  <div><span>Cliente B · evento</span><b>R$ 850</b></div>
+  <div><span>Cliente C · fotos</span><b>R$ 430</b></div>
+ </div>
+</div></div></section>
+<section class="block" style="padding-top:0"><div class="wrap" style="max-width:720px">
+ <h2>Dúvidas rápidas</h2>
+ <details><summary>Preciso pagar o Canva?</summary><p>Não. A conta gratuita serve para os kits de modelos.</p></details>
+ <details><summary>Como eu recebo?</summary><p>Depois da compra você recebe um PDF com o link do kit para copiar no Canva.</p></details>
+ <details><summary>Os preços que aparecem nos modelos são fixos?</summary><p>Não. Nomes, preços e datas são exemplos para você trocar.</p></details>
+ <details><summary>E se eu não gostar?</summary><p>Peça o reembolso em até 7 dias pela própria plataforma de venda.</p></details>
+</div></section>
+</main>
+<footer><b>Infogenio Shop</b><br>Pagamento processado pela Kiwify.</footer>
+<dialog id="z"><img alt=""></dialog>
+<script>
+const d=document.getElementById('z'),b=d.querySelector('img');
+document.querySelectorAll('.shot').forEach(s=>s.onclick=()=>{const i=s.querySelector('img');b.src=i.src;b.alt=i.alt;d.showModal()});
+d.onclick=()=>d.close();
+</script>
+</body></html>
