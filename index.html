@@ -300,5 +300,6 @@ const seen=new Set();
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));$('bar').classList.toggle('off',seen.size>0)});
 document.querySelectorAll('header,#stage,.end,#orcamentos').forEach(el=>io.observe(el));
 </script>
+<script data-goatcounter="https://infogenioshopping.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
