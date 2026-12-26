@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Infogenio Shop · Seu negócio pronto para vender neste Natal</title>
+<title>Infogenio Shop · Seu negócio pronto para vender em 2027</title>
 <meta name="description" content="Cardápios, tabelas de preço, fichas e posts prontos para editar no Canva grátis. Kits por R$ 9,90, pagamento único, reembolso em até 7 dias.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230B2E22'/><text x='32' y='43' font-size='32' font-weight='800' text-anchor='middle' fill='%23F4B344' font-family='Arial'>iS</text></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,7 +112,7 @@ dialog img{max-height:90vh;border-radius:10px;cursor:zoom-out}
 </style>
 </head>
 <body>
-<div class="top" id="xmas">Modelos prontos para vender neste Natal</div>
+<div class="top" id="xmas">Ano novo, preços novos: deixe sua tabela de 2027 pronta.</div>
 
 <header class="hero">
  <div class="wrap nav"><span class="brand">Infogenio <i>Shop</i></span><a href="#kits">Ver os kits ↓</a></div>
@@ -126,7 +126,7 @@ dialog img{max-height:90vh;border-radius:10px;cursor:zoom-out}
   <div class="shotbox">
    <img src="hero.jpg" alt="Imagem ilustrativa: dona de confeitaria no balcão com o celular">
    <img class="float f1" src="doceria-1.webp" alt="Modelo de cardápio de doces">
-   <img class="float f2" src="padaria-5.webp" alt="Modelo de post de panetone">
+   <img class="float f2" src="salao-1.webp" alt="Modelo de tabela de preços de salão">
   </div>
  </div>
 </header>
@@ -248,7 +248,7 @@ const K=[
   items:['Cardápio de doces','Tabela de sabores','2 etiquetas','Ficha de encomenda','Orçamento','Cartão de agradecimento','3 posts','Bônus: 4 peças de Natal'],
   pics:['Cardápio de doces','Bônus de Natal','Post de promoção','Sabores e tamanhos','Post sabor do dia'],buy:'HbZREdZ',more:'Kit-Doceria-Pronta-12-10'},
  {id:'padaria',tab:'🥖 Padaria',name:'Kit Panificadora Pronta',bg:'#2A190E',fg:'#FBF1E2',acc:'#F2B96B',
-  phrase:'Do cardápio ao post do panetone: sua padaria pronta para o Natal.',
+  phrase:'Cardápio, encomendas e posts: sua padaria organizada para o ano que começa.',
   items:['Cardápio de pães','Salgados e doces (o cento)','Cardápio de Natal','Cestas de café','Ficha de encomenda','Etiqueta de pão caseiro','4 posts para redes'],
   pics:['Cardápio de pães','Natal na padaria','Cestas de café','Salgados e doces','Post do panetone'],buy:'teqHtNn',more:'Kit-Panificadora-Pronta-12-11'},
  {id:'manicure',tab:'💅 Manicure',name:'Kit Manicure Pronta',bg:'#3A1226',fg:'#FBEFF1',acc:'#E3BC74',
@@ -294,8 +294,6 @@ $('zoom').onclick=()=>{const d=$('dlg').querySelector('img');d.src=$('big').src;
 $('dlg').onclick=()=>$('dlg').close();
 const words=['Cardápios','Tabelas de preço','Fichas de encomenda','Etiquetas','Orçamentos','Cartões','Agendas','Posts'].map(w=>`<span>${w}</span><span>✦</span>`).join('');
 $('tick').innerHTML=words+words;
-const now=new Date(),days=Math.ceil((new Date(now.getFullYear(),11,25)-now)/864e5);
-if(days>1)$('xmas').textContent=`Faltam ${days} dias para o Natal. Deixe seus preços prontos hoje.`;
 const seen=new Set();
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));$('bar').classList.toggle('off',seen.size>0)});
 document.querySelectorAll('header,#stage,.end,#orcamentos').forEach(el=>io.observe(el));
